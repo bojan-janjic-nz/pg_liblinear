@@ -1,0 +1,5 @@
+# pg_liblinear extension
+comment = 'Batch binary logistic regression using LIBLINEAR'
+default_version = '1.1'
+module_pathname = '$libdir/pg_liblinear'
+relocatable = true
